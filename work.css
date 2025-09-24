@@ -1,0 +1,383 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+nav{
+    background-color: rgb(36, 34, 34);
+    box-shadow:3px 3px 5px black;
+    display: flex;
+    align-items: center;
+    position: sticky; top: 0;
+    backdrop-filter: blur(0px);
+    
+    
+
+    
+}
+.boss{
+  text-align: left;
+  margin-left: -20em;
+  font-style: oblique;
+  font-size: x-large;
+}
+nav ul {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-display: none;
+
+}
+nav li{
+    height: 80px;
+}
+nav a{
+    height: 100%;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+}
+nav li :first-child{
+    margin-right: auto;
+}
+.nav1{
+    font-style: italic;
+    font-size: large;
+}
+.first-container{
+    background-image: url(first2.jpg);
+    height: 50rem;
+    width: 187.7ex;
+    background-attachment: fixed;
+    background-size: cover;
+    
+}
+.head{
+    color: white;
+    font-style: italic;
+    font-size: xx-large;
+    margin-left: 5%;
+    font-size: 4.5em;
+    
+    
+    
+}
+.btn1{
+    background-color: white;
+    color: black;
+    height: 3em;
+    width: 9em;
+    border-radius: 3ex;
+    cursor: pointer;
+    margin-left: 4%;
+    background: transparent;
+    font-size: 1em;
+    font-family: serif;
+}
+.second-container{
+    background-color: white;
+    height: 7em;
+    padding-top: -10em;
+    box-shadow: 4px 3px 9px;
+    margin-top: -9em;
+}
+.text3{
+     font-family: 'Times New Roman', Times, serif;
+    font-size: x-large;
+    font-style: oblique;
+    padding-top: 32px;
+    padding-bottom: 32px;
+    margin: 0 auto 0 auto;
+}
+.F{
+    color: white;
+    text-align: center;
+    font-size: 5em;
+    font-style: oblique;
+}
+.bent{
+    display: inline-block;
+    transform: rotate(-90deg);
+    margin-left: -6%;
+    margin-bottom: -30em;
+    margin-top: -10em;
+    background-attachment: fixed;
+    color: aliceblue;
+    font-size: 1.5em;
+    
+    
+}
+.btn1:hover{
+    border: 1px solid orange;
+    background: black;
+    color: white;
+    transition: 1s;
+}
+.bt2{
+    background-color: black;
+    color: white;
+    height: 3em;
+    width: 13em;
+    border-radius: 3ex;
+    cursor: pointer;
+    margin-left: 4%;
+    float: right;
+    margin-right: -18em;
+    text-decoration: none;
+    
+}
+.head3{
+    margin-left: 5%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.head4{
+    margin-left: 8%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.head6{
+    font-size: medium;
+    margin-left: 9.6%;
+    line-height: 1.7;
+    font-family: cursive;
+}
+.bt3{
+    background: transparent;
+    color: black;
+    height: 3em;
+    width: 13em;
+    border-radius: 3ex;
+    cursor: pointer;
+    margin-left: 9%;
+    font-style: italic;
+}
+.bt3:hover{
+    transition: 1s;
+    background: black;
+    color: white;
+}
+.fourth-container{
+    background-color: rgb(24, 23, 23);
+    height: 43em;
+}
+.head5{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-left: 9%;
+    font-size: 3em;
+}
+.bt5{
+    background: transparent;
+    color: white;
+    height: 4em;
+    width: 15em;
+    border-radius: 3ex;
+    cursor: pointer;
+    margin-left: 9%;
+    font-family: monospace;
+}
+.bt5:hover{
+    transition: 1s;
+    background: white;
+    color: black;
+}
+.image{
+    float: right;
+    width: 24em;
+    height: 29em;
+    border-radius: 4ex;
+    margin-top: -25em;
+    margin-right: 9%;
+
+}
+.box1{
+    background-color: white;
+    width: 28em;
+    height: 20em;
+    border-radius: 2rem;
+    margin-top: -13em;
+    float: right;
+    margin-right: 3%;
+    
+}
+.d1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+.b1{
+    font-family: cursive; 
+    text-align: center;
+    margin-top: -4ex;
+}
+.b2{
+    font-family: cursive;
+    text-align: center;
+}
+.b3{
+    font-family: cursive;
+    text-align: center;
+}
+.bo{
+    background-color: black;
+    color: white;
+    height: 3em;
+    width: 9em;
+    border-radius: 3ex;
+    cursor: no-drop;
+    margin-left: 4%;
+        font-size: 1em;
+    font-family: serif;
+    align-self: center;
+    margin-left: 9em;
+    
+}
+.box2{
+    background-color: white;
+    width: 28em;
+    height: 20em;
+    border-radius: 2rem;
+    margin-top: 3em;
+    margin-left: 20em;
+
+
+    
+    
+}
+.qu{
+    text-align: center;
+    color: black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.ma1{
+    font-family: cursive;
+    background-color: white;
+    box-shadow: 4px 5px 7px;
+    width: 21em;
+    border-radius: 2rex;
+    text-align: center;
+    height: 29rex;
+}
+.c1{
+    background-color: rgb(199, 87, 12);
+    width: 2.7em;
+    height: 3em;
+    border-radius: 2em;
+}
+.ma2{
+    font-family: cursive;
+    background-color: white;
+    box-shadow: 4px 5px 7px;
+    width: 21em;
+    border-radius: 2rex;
+    text-align: center;
+    height: 29rex;
+}
+.c2{
+    background-color: rgb(199, 87, 12);
+    width: 2.7em;
+    height: 3em;
+    border-radius: 2em;
+}
+.ma3{
+    font-family: cursive;
+    background-color: white;
+    box-shadow: 4px 5px 7px;
+    width: 21em;
+    border-radius: 2rex;
+    text-align: center;
+    height: 29rex;
+}
+.c3{
+    background-color: rgb(199, 87, 12);
+    width: 2.7em;
+    height: 3em;
+    border-radius: 2em;
+}
+.ma1:hover,
+.ma2:hover,
+.ma3:hover{
+    transform: scale(1.05);
+    transition: 0.5s;
+    background-color: rgb(34, 33, 33);
+    color: white;
+}
+.Quotes{
+     display: flex;
+    justify-content: space-evenly;
+    align-content: normal;
+
+}
+.r{
+  width: 15em;
+  height: 3em;
+  background-color: white;
+  color: black;
+  border-radius: 3em;
+  margin-left: 45em;
+  font-family: fantasy;
+}
+.r:hover{
+    background-color: black;
+    color: white;
+    transition: 1s;
+}
+.g{
+    color: black;
+}
+.g:hover{
+    color: white;
+    transition: 1s;
+}
+.six-container{
+    background-color:  rgb(24, 23, 23);
+    height: 40rem;
+}
+.w{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: white;
+    font-size: 4em;
+}
+.fi{
+    width: 39rem;
+    margin-left: 5%;
+    border-radius: 3rem;
+}
+.ben{
+    text-align: center;
+    color: white;
+    font-family: cursive;
+}
+.footer{
+    background-color:  rgb(24, 23, 23);
+    color: white;
+    height: 10rem;
+}
+.co{
+    text-align: center;
+    font-family: cursive;
+}
+.fb{
+    width: 2em;
+    margin-left: 8em;
+    
+}
+.service{
+    color: white;
+    text-decoration: none;
+}
+.service:hover{
+    color: black;
+}
+.more{
+    color: black;
+    text-decoration: solid;
+}
+.more:hover{
+    color: white;
+    
+}

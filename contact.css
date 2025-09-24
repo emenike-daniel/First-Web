@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+nav{
+    background-color: rgb(36, 34, 34);
+    box-shadow:3px 3px 5px black;
+    display: flex;
+    align-items: center;
+    position: sticky; top: 0;
+    backdrop-filter: blur(0px);
+    
+    
+
+    
+}
+.boss{
+  text-align: left;
+  margin-left: -9em;
+  font-style: oblique;
+  font-size: x-large;
+}
+nav ul {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-display: none;
+
+}
+nav li{
+    height: 80px;
+}
+nav a{
+    height: 100%;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+}
+nav li :first-child{
+    margin-right: auto;
+}
+.nav1{
+    font-style: italic;
+    font-size: large;
+}
+
+.bt2{
+    background-color: white;
+    color: black;
+    height: 3em;
+    width: 13em;
+    border-radius: 3cqmin;
+    margin-left: 4%;
+    float: right;
+    margin-right: -18em;
+    
+}
+.bt2:hover{
+    transition: 1s;
+    background: black;
+    color: white;
+}
+/* Responsive Fitness Page CSS */
+.big-box {
+    background: linear-gradient(to top, rgb(31, 29, 29), rgb(56, 55, 55));
+    width: 90%;
+    max-width: 1200px;
+    box-shadow: 6px 6px 9px;
+    min-height: 60vh;
+    margin: 2vh auto;
+    padding: 2vw;
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    height: 40em;
+    
+}
+.h1{
+    color: rgb(179, 174, 174);
+    font-size: 3em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode';
+}
+.lab1{
+    height: 2em;
+    width: 35em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: black;
+    color: white;
+    margin-top: 19em;
+    margin-left: -23em;
+    text-align: center;
+    border-radius: 1rem;
+}
+.lab1:hover{
+    transform: scale(1.2);
+    transition: 1s;
+    
+}
+.lab2{
+   height: 2em;
+    width: 35em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: black;
+    color: white;
+    margin-top: 24em;
+    margin-left: -35.5em; 
+    border-radius: 1rem;
+    text-align: center;
+}
+.lab2:hover{
+    transform: scale(1.2);
+    transition: 1s;
+}
+.lab3{
+    height: 2em;
+    width: 35em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: black;
+    color: white;
+    margin-top: 29em;
+    margin-left: -35.5em; 
+    border-radius: 1rem;
+    text-align: center;
+}
+.lab3:hover{
+    transform: scale(1.2);
+    transition: 1s;
+    
+}
+.lab4{
+     height: 2em;
+    width: 35em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: black;
+    color: white;
+    margin-top: 34em;
+    margin-left: -35.5em; 
+    border-radius: 1rem;
+    text-align: center;
+}
+.lab4:hover{
+    transform: scale(1.2);
+    transition: 1s;
+    
+}
+.lab5{
+     height: 2em;
+    width: 35em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: black;
+    color: white;
+    margin-top: 39em;
+    margin-left: -71.5ex; 
+    border-radius: 1rem;
+    text-align: center;
+}
+.lab5:hover{
+    transform: scale(1.2);
+    transition: 1s;
+    
+}
+.button{
+    height: 5cqh;
+    width: 9em;
+    border-radius: 2em;
+    margin-top: 43em;
+    margin-left: -37em;
+    
+}
+.bn{
+    text-decoration: none;
+    color: black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.bn:hover{
+    color: white;
+}
+.button:hover{
+    background-color: black;
+    color: white;
+    transition: 1s;
+}
+.too{
+    height: fit-content;
+}
+.you{
+    margin-left: 69.4ex;
+    margin-top: 9em;
+    color: white;
+    font-family: monospace;
+}
+.email{
+    width: 3rem;
+    height: 3rem;
+    margin-top: 31ex;
+    margin-left: -34ex;
+    
+}
+.email1{
+    color: white;
+    margin-top: 33ex;
+    margin-left: -0.0em;
+}
+.twi{
+    width: 3rem;
+    height: 3rem;
+    margin-top: 43ex;
+    margin-left: -27.3ex;
+}
+.tw{
+    color: white;
+    margin-top: 45ex;
+    margin-left: -0.0em;
+}
+.face{
+  width: 3rem;
+    height: 3rem;
+    margin-top: 55ex;
+    margin-left: -19.1ex;  
+}
+.fur{
+     color: white;
+    margin-top: 57ex;
+    margin-left: -0.0em;
+}
